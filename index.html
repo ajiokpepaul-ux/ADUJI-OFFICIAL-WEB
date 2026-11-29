@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a12">
+  <meta name="description" content="ADUJI — a smarter, more personal experience for Android TV. Explore the launcher, connect companion app, and ChronoSense.">
+  <title>ADUJI — Your screen. Your universe.</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080a12;--panel:#101522;--line:rgba(177,193,255,.13);--muted:#9ba6bd;--text:#f4f6ff;--blue:#76a8ff;--violet:#a78bfa;--cyan:#67e8f9}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 76% 2%,rgba(91,87,255,.19),transparent 34rem),radial-gradient(ellipse at 10% 36%,rgba(34,211,238,.09),transparent 28rem),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.16em}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--cyan),var(--blue),var(--violet));display:grid;place-items:center;color:#07101d;font-weight:950;box-shadow:0 0 30px #6d8cff55}.navlinks{display:flex;gap:28px;color:#bdc6d9;font-size:14px}.navlinks a:hover{color:white}.pill{border:1px solid var(--line);border-radius:999px;padding:9px 15px;color:#dbe6ff;font-size:13px}
+    .hero{padding:104px 0 84px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#b9c9ff;border:1px solid #8da9ff35;background:#8da9ff0d;border-radius:999px;padding:7px 13px;font-size:12px;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;background:#74f0d2;border-radius:50%;box-shadow:0 0 14px #74f0d2}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.99;letter-spacing:-.065em;margin:25px 0 22px;max-width:750px}.gradient{background:linear-gradient(100deg,#f7f8ff 12%,#a9c7ff 48%,#bd9cff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:#aeb9ce;max-width:580px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:13px;font-weight:750;font-size:14px;transition:.2s;border:1px solid var(--line)}.btn:hover{transform:translateY(-2px)}.primary{color:#07101d;background:linear-gradient(110deg,#8ee8f7,#8daeff 55%,#b79aff);box-shadow:0 12px 40px #719cff30;border:0}.secondary{background:#ffffff08;color:#e8edff}.fine{font-size:12px;color:#78849d;margin-top:14px}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a4eaff 0,#6f91ff 20%,#6e56c9 48%,#17182e 72%);filter:blur(.2px);opacity:.72;box-shadow:0 0 90px #776cff55, inset -25px -25px 65px #050713}.orbit{position:absolute;width:390px;height:170px;border:1px solid #9bb4ff4a;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 30px #819bff18}.orbit.two{transform:rotate(55deg);width:350px;height:210px;border-color:#6fe5f44a}.glass{position:relative;z-index:2;width:min(340px,90%);padding:22px;border:1px solid #ffffff26;border-radius:22px;background:linear-gradient(145deg,#1b2340dd,#0c1222e8);backdrop-filter:blur(20px);box-shadow:0 25px 90px #0009}.glass-top{display:flex;justify-content:space-between;color:#9eaccb;font-size:11px;letter-spacing:.14em}.clock{font-size:48px;font-weight:750;letter-spacing:-.06em;margin:20px 0 3px}.weather{color:#b7c5df;font-size:13px}.minirow{display:flex;gap:8px;margin-top:24px}.mini{height:62px;flex:1;border:1px solid #ffffff12;border-radius:12px;background:linear-gradient(145deg,#ffffff14,#ffffff04)}
+    section{padding:78px 0}.section-head{max-width:650px;margin-bottom:32px}.kicker{color:#91baff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:750}.section-head h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,#141b2bdf,#0d111cdd);min-height:220px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#7ddff322,#a78bfa22);border:1px solid #9db4ff28;font-size:20px}.card h3{margin:20px 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .downloads{display:grid;grid-template-columns:1fr 1fr;gap:18px}.download-card{padding:28px;border-radius:22px;background:linear-gradient(145deg,#171f32,#0c111d);border:1px solid var(--line)}.download-card .tag{font-size:11px;color:#9ebdff;letter-spacing:.15em;text-transform:uppercase}.download-card h3{font-size:26px;margin:12px 0 5px}.download-card p{color:var(--muted);min-height:48px}.download-card .btn{margin-top:14px}.status{font-size:12px;color:#8ce6c8;margin-top:13px}
+    .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:38px;align-items:center}.portrait{min-height:300px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(circle at 50% 30%,#7e8dff55,transparent 40%),linear-gradient(145deg,#18243b,#0b101b);display:grid;place-items:center;overflow:hidden}.monogram{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;font-size:48px;font-weight:850;letter-spacing:-.08em;color:#e8f0ff;border:1px solid #c7d5ff55;background:linear-gradient(145deg,#8de5f533,#a78bfa44);box-shadow:0 0 80px #829bff44}.about h2{font-size:clamp(32px,4vw,46px);letter-spacing:-.05em;line-height:1.1;margin:12px 0}.about p{color:var(--muted)}.quote{border-left:2px solid #9bb2ff;padding-left:18px;color:#d9e3ff!important}
+    .cta{padding:38px;border-radius:26px;border:1px solid #9db5ff35;background:radial-gradient(ellipse at 85% 20%,#8b7dff24,transparent 45%),linear-gradient(120deg,#151d30,#0c111d)}.cta h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.05em;margin:10px 0}.cta p{color:var(--muted);max-width:650px}.footer{padding:28px 0 40px;border-top:1px solid var(--line);color:#79859c;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:10px}.visual{min-height:340px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.portrait{min-height:230px}.navlinks{gap:13px}.navlinks a:nth-child(2){display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.navlinks{font-size:12px;gap:10px}.navlinks a:nth-child(3){display:none}.hero h1{font-size:54px}.lead{font-size:16px}.grid,.downloads{grid-template-columns:1fr}.card{min-height:0}.glass{width:300px}.orb{width:230px;height:230px}.orbit{width:300px}.footer{display:block}.footer span{display:block;margin:6px 0}}
+  </style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#"><span class="mark">A</span><span>ADUJI</span></a>
+  <nav class="navlinks"><a href="#experience">Experience</a><a href="#downloads">Downloads</a><a href="#creator">Creator</a></nav>
+  <a class="pill" href="#downloads">Get Aduji ↗</a>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> A new dimension for your screen</span>
+      <h1>Your screen.<br><span class="gradient">Your universe.</span></h1>
+      <p class="lead">Meet ADUJI — a thoughtful Android TV experience built around personalisation, atmosphere and a more connected way to enjoy your screen.</p>
+      <div class="actions"><a class="btn primary" href="#downloads">Explore downloads <span>↗</span></a><a class="btn secondary" href="#experience">Discover ADUJI</a></div>
+      <p class="fine">Made with curiosity. Designed to feel like yours.</p>
+    </div>
+    <div class="visual" aria-label="Abstract futuristic ADUJI interface artwork"><div class="orb"></div><div class="orbit"></div><div class="orbit two"></div><div class="glass"><div class="glass-top"><span>ADUJI HOME</span><span>● CONNECTED</span></div><div class="clock">08:42</div><div class="weather">A calmer, more personal home screen.</div><div class="minirow"><div class="mini"></div><div class="mini"></div><div class="mini"></div></div></div></div>
+  </div>
+  <section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">The ADUJI experience</div><h2>More than a launcher.<br>A living interface.</h2><p>Designed to make the big screen feel personal, useful and alive.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">◷</div><h3>ChronoSense</h3><p>A time-aware visual experience that can shift its atmosphere throughout the day, from bright mornings to calmer evenings.</p></article>
+      <article class="card"><div class="icon">▦</div><h3>Your TV, your layout</h3><p>A home screen built around the apps and shortcuts that matter, with personalisation at the centre.</p></article>
+      <article class="card"><div class="icon">⌁</div><h3>Connected companion</h3><p>ADUJI Connect brings a companion-phone experience to the TV setup, including the pairing workflow.</p></article>
+    </div>
+  </div></section>
+  <section id="downloads"><div class="wrap"><div class="section-head"><div class="kicker">Get started</div><h2>Two apps. One ecosystem.</h2><p>Choose the app for your device. Each button downloads the APK directly from this website.</p></div>
+    <div class="downloads">
+      <article class="download-card"><div class="tag">For Android TV</div><h3>ADUJI TV Launcher</h3><p>The big-screen home experience, including personalisation and ChronoSense.</p><a class="btn primary" href="/downloads/aduji-tv.apk" download="ADUJI-TV.apk">Download ADUJI TV ↓</a><div class="status">Latest CI workflow · v3.2.0</div></article>
+      <article class="download-card"><div class="tag">For Android phones</div><h3>ADUJI Connect</h3><p>The companion app for pairing your phone with your ADUJI TV experience.</p><a class="btn secondary" href="/downloads/aduji-connect.apk" download="ADUJI-Connect.apk">Download ADUJI Connect ↓</a><div class="status">Latest CI workflow · v1.0.0</div></article>
+    </div>
+    <p class="fine">Direct APK downloads will be available here after the signed release packages are published.</p>
+  </div></section>
+  <section id="creator"><div class="wrap about">
+    <div class="portrait" role="img" aria-label="Creator portrait placeholder"><div class="monogram">PA</div></div>
+    <div><div class="kicker">Behind the project</div><h2>Built with a big-screen vision.</h2><p>I'm the creator behind ADUJI. I started this project with a simple ambition: make the Android TV experience feel more intentional, more personal and more enjoyable to use.</p><p>ADUJI is an ongoing independent project shaped by experimentation, learning and a belief that everyday technology can feel extraordinary.</p><p class="quote">“Technology should adapt to the person using it — not the other way around.”</p></div>
+  </div></section>
+  <section><div class="wrap"><div class="cta"><div class="kicker">Welcome to ADUJI</div><h2>Make your screen feel like yours.</h2><p>Explore the apps, discover the experience and follow the journey as ADUJI grows.</p><a class="btn primary" href="#downloads">Get the apps ↗</a></div></div></section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> ADUJI. Built for a more personal screen.</span><span>Independent project · Android TV & Android</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
