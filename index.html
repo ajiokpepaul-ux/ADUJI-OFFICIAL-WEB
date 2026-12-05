@@ -3,61 +3,454 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080a12">
-  <meta name="description" content="ADUJI — a smarter, more personal experience for Android TV. Explore the launcher, connect companion app, and ChronoSense.">
-  <title>ADUJI — Your screen. Your universe.</title>
+  <meta name="theme-color" content="#070910">
+  <meta name="description" content="Meet ADUJI TV: a more personal Android TV and Fire TV home screen, shaped by cinematic wallpapers, intelligent ambience and a connected companion.">
+  <meta property="og:title" content="ADUJI TV — Make the screen yours">
+  <meta property="og:description" content="A more personal home screen for the biggest screen in your home.">
+  <meta property="og:type" content="website">
+  <title>ADUJI TV — Make the screen yours</title>
   <style>
-    :root{color-scheme:dark;--bg:#080a12;--panel:#101522;--line:rgba(177,193,255,.13);--muted:#9ba6bd;--text:#f4f6ff;--blue:#76a8ff;--violet:#a78bfa;--cyan:#67e8f9}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 76% 2%,rgba(91,87,255,.19),transparent 34rem),radial-gradient(ellipse at 10% 36%,rgba(34,211,238,.09),transparent 28rem),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.16em}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--cyan),var(--blue),var(--violet));display:grid;place-items:center;color:#07101d;font-weight:950;box-shadow:0 0 30px #6d8cff55}.navlinks{display:flex;gap:28px;color:#bdc6d9;font-size:14px}.navlinks a:hover{color:white}.pill{border:1px solid var(--line);border-radius:999px;padding:9px 15px;color:#dbe6ff;font-size:13px}
-    .hero{padding:104px 0 84px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#b9c9ff;border:1px solid #8da9ff35;background:#8da9ff0d;border-radius:999px;padding:7px 13px;font-size:12px;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;background:#74f0d2;border-radius:50%;box-shadow:0 0 14px #74f0d2}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.99;letter-spacing:-.065em;margin:25px 0 22px;max-width:750px}.gradient{background:linear-gradient(100deg,#f7f8ff 12%,#a9c7ff 48%,#bd9cff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:#aeb9ce;max-width:580px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:13px;font-weight:750;font-size:14px;transition:.2s;border:1px solid var(--line)}.btn:hover{transform:translateY(-2px)}.primary{color:#07101d;background:linear-gradient(110deg,#8ee8f7,#8daeff 55%,#b79aff);box-shadow:0 12px 40px #719cff30;border:0}.secondary{background:#ffffff08;color:#e8edff}.fine{font-size:12px;color:#78849d;margin-top:14px}
-    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a4eaff 0,#6f91ff 20%,#6e56c9 48%,#17182e 72%);filter:blur(.2px);opacity:.72;box-shadow:0 0 90px #776cff55, inset -25px -25px 65px #050713}.orbit{position:absolute;width:390px;height:170px;border:1px solid #9bb4ff4a;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 30px #819bff18}.orbit.two{transform:rotate(55deg);width:350px;height:210px;border-color:#6fe5f44a}.glass{position:relative;z-index:2;width:min(340px,90%);padding:22px;border:1px solid #ffffff26;border-radius:22px;background:linear-gradient(145deg,#1b2340dd,#0c1222e8);backdrop-filter:blur(20px);box-shadow:0 25px 90px #0009}.glass-top{display:flex;justify-content:space-between;color:#9eaccb;font-size:11px;letter-spacing:.14em}.clock{font-size:48px;font-weight:750;letter-spacing:-.06em;margin:20px 0 3px}.weather{color:#b7c5df;font-size:13px}.minirow{display:flex;gap:8px;margin-top:24px}.mini{height:62px;flex:1;border:1px solid #ffffff12;border-radius:12px;background:linear-gradient(145deg,#ffffff14,#ffffff04)}
-    section{padding:78px 0}.section-head{max-width:650px;margin-bottom:32px}.kicker{color:#91baff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:750}.section-head h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,#141b2bdf,#0d111cdd);min-height:220px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#7ddff322,#a78bfa22);border:1px solid #9db4ff28;font-size:20px}.card h3{margin:20px 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
-    .downloads{display:grid;grid-template-columns:1fr 1fr;gap:18px}.download-card{padding:28px;border-radius:22px;background:linear-gradient(145deg,#171f32,#0c111d);border:1px solid var(--line)}.download-card .tag{font-size:11px;color:#9ebdff;letter-spacing:.15em;text-transform:uppercase}.download-card h3{font-size:26px;margin:12px 0 5px}.download-card p{color:var(--muted);min-height:48px}.download-card .btn{margin-top:14px}.status{font-size:12px;color:#8ce6c8;margin-top:13px}
-    .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:38px;align-items:center}.portrait{min-height:300px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(circle at 50% 30%,#7e8dff55,transparent 40%),linear-gradient(145deg,#18243b,#0b101b);display:grid;place-items:center;overflow:hidden}.monogram{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;font-size:48px;font-weight:850;letter-spacing:-.08em;color:#e8f0ff;border:1px solid #c7d5ff55;background:linear-gradient(145deg,#8de5f533,#a78bfa44);box-shadow:0 0 80px #829bff44}.about h2{font-size:clamp(32px,4vw,46px);letter-spacing:-.05em;line-height:1.1;margin:12px 0}.about p{color:var(--muted)}.quote{border-left:2px solid #9bb2ff;padding-left:18px;color:#d9e3ff!important}
-    .cta{padding:38px;border-radius:26px;border:1px solid #9db5ff35;background:radial-gradient(ellipse at 85% 20%,#8b7dff24,transparent 45%),linear-gradient(120deg,#151d30,#0c111d)}.cta h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.05em;margin:10px 0}.cta p{color:var(--muted);max-width:650px}.footer{padding:28px 0 40px;border-top:1px solid var(--line);color:#79859c;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:10px}.visual{min-height:340px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.portrait{min-height:230px}.navlinks{gap:13px}.navlinks a:nth-child(2){display:none}}
-    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.navlinks{font-size:12px;gap:10px}.navlinks a:nth-child(3){display:none}.hero h1{font-size:54px}.lead{font-size:16px}.grid,.downloads{grid-template-columns:1fr}.card{min-height:0}.glass{width:300px}.orb{width:230px;height:230px}.orbit{width:300px}.footer{display:block}.footer span{display:block;margin:6px 0}}
+    :root {
+      color-scheme: dark;
+      --bg: #070910;
+      --surface: #0d1220;
+      --surface-2: #111a2b;
+      --line: rgba(185, 204, 255, .13);
+      --line-strong: rgba(185, 204, 255, .23);
+      --text: #f5f7ff;
+      --muted: #a3aec4;
+      --soft: #75829d;
+      --cyan: #79e8f4;
+      --blue: #82aaff;
+      --violet: #b49aff;
+      --green: #8ce7c6;
+      --radius: 22px;
+      --max: 1180px;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 78% -10%, rgba(108, 91, 255, .17), transparent 36rem),
+        radial-gradient(ellipse at 5% 35%, rgba(36, 199, 224, .08), transparent 30rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .announcement { border-bottom: 1px solid var(--line); color: #c9d5ed; font-size: 12px; text-align: center; padding: 9px 16px; background: rgba(255,255,255,.018); }
+    .announcement span { color: var(--cyan); margin-right: 8px; }
+    .nav-shell { position: sticky; top: 0; z-index: 20; background: rgba(7,9,16,.78); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 850; letter-spacing: .19em; font-size: 14px; }
+    .brand-mark { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; color: #07101a; font-size: 20px; font-weight: 950; letter-spacing: -.08em; background: linear-gradient(135deg, var(--cyan), var(--blue) 55%, var(--violet)); box-shadow: 0 0 28px rgba(123,164,255,.28); }
+    .nav-links { display: flex; align-items: center; gap: 28px; color: #b8c3d9; font-size: 13px; }
+    .nav-links a { transition: color .2s ease; }
+    .nav-links a:hover { color: white; }
+    .nav-cta { border: 1px solid var(--line-strong); border-radius: 999px; padding: 10px 16px; color: #eaf2ff; font-size: 13px; font-weight: 700; transition: .2s ease; }
+    .nav-cta:hover { border-color: #8dc9ee88; background: #8dc9ee10; }
+    .hero { min-height: 650px; display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 44px; padding-block: 76px 64px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px; border: 1px solid rgba(125,196,255,.2); border-radius: 999px; background: rgba(119,164,255,.07); color: #c5d7ff; text-transform: uppercase; letter-spacing: .14em; font-size: 10px; font-weight: 750; }
+    .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 13px var(--green); }
+    h1 { max-width: 690px; margin: 24px 0 20px; font-size: clamp(52px, 7.2vw, 88px); line-height: .99; letter-spacing: -.075em; font-weight: 820; }
+    .gradient { background: linear-gradient(105deg, #f8fbff 4%, #a9d9f7 42%, #aeb8ff 72%, #d0aaff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 590px; color: var(--muted); font-size: 17px; line-height: 1.8; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 19px; border-radius: 13px; border: 1px solid var(--line-strong); font-size: 13px; font-weight: 760; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: #07111a; border: 0; background: linear-gradient(110deg, #91edf0, #94baff 60%, #c4a7ff); box-shadow: 0 12px 34px rgba(116,164,255,.2); }
+    .button-secondary { color: #e6edff; background: rgba(255,255,255,.035); }
+    .button-secondary:hover { border-color: rgba(133,208,240,.5); }
+    .hero-note { margin-top: 17px; color: var(--soft); font-size: 11px; }
+    .hero-art { min-height: 440px; position: relative; display: grid; place-items: center; isolation: isolate; }
+    .halo { position: absolute; width: 360px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(95,130,255,.27), rgba(104,78,218,.12) 44%, transparent 70%); filter: blur(12px); z-index: -2; }
+    .orbit { position: absolute; width: 440px; height: 190px; border: 1px solid rgba(140,174,255,.25); border-radius: 50%; transform: rotate(-27deg); z-index: -1; }
+    .orbit.orbit-two { width: 390px; height: 250px; transform: rotate(53deg); border-color: rgba(104,220,238,.2); }
+    .tv-frame { width: min(100%, 510px); padding: 10px; border: 1px solid rgba(214,228,255,.3); border-radius: 25px; background: linear-gradient(145deg, #303a54, #101726 35%, #080c15); box-shadow: 0 35px 100px #000b, 0 0 65px rgba(99,129,255,.13); transform: perspective(1000px) rotateY(-5deg) rotateX(2deg); }
+    .tv-screen { position: relative; min-height: 310px; overflow: hidden; border-radius: 17px; padding: 22px; background: radial-gradient(ellipse at 78% 15%, rgba(149,113,255,.52), transparent 36%), radial-gradient(ellipse at 15% 100%, rgba(31,196,215,.25), transparent 40%), linear-gradient(130deg, #17233d, #0b1020 60%, #17122c); }
+    .screen-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #dbe6ff; font-size: 10px; letter-spacing: .12em; }
+    .screen-time { margin-top: 24px; font-size: 46px; line-height: 1; font-weight: 780; letter-spacing: -.07em; }
+    .screen-date { color: #c1cce2; font-size: 11px; margin-top: 7px; }
+    .screen-greeting { margin-top: 28px; color: #eaf0ff; font-size: 13px; font-weight: 700; }
+    .screen-sub { color: #b5c3de; font-size: 10px; margin-top: 2px; }
+    .app-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; margin-top: 16px; }
+    .app-tile { aspect-ratio: 1.22; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.14); border-radius: 11px; background: linear-gradient(145deg, rgba(255,255,255,.17), rgba(255,255,255,.035)); color: #e7efff; font-size: 19px; box-shadow: inset 0 1px rgba(255,255,255,.12); }
+    .app-tile.focused { border-color: rgba(137,226,245,.9); box-shadow: 0 0 0 2px rgba(137,226,245,.28), 0 0 24px rgba(93,199,240,.23); transform: scale(1.045); }
+    .screen-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; color: #aebbd4; font-size: 9px; }
+    .tv-stand { width: 100px; height: 17px; margin: 0 auto; border-bottom: 4px solid #303a50; border-left: 12px solid transparent; border-right: 12px solid transparent; }
+    .art-caption { position: absolute; right: 0; bottom: 4px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 12px; background: rgba(11,16,29,.78); color: #b8c9e6; font-size: 10px; backdrop-filter: blur(12px); }
+    .trust-strip { border-block: 1px solid var(--line); background: rgba(255,255,255,.018); }
+    .trust-items { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; padding-block: 21px; }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 10px; color: #c1cce0; font-size: 11px; text-align: center; }
+    .trust-icon { color: var(--cyan); font-size: 16px; }
+    section { padding-block: 94px; }
+    .section-heading { max-width: 690px; margin-bottom: 36px; }
+    .kicker { color: #8fddec; font-size: 10px; letter-spacing: .19em; text-transform: uppercase; font-weight: 800; }
+    h2 { margin: 12px 0 13px; font-size: clamp(34px, 4.7vw, 54px); line-height: 1.08; letter-spacing: -.06em; font-weight: 790; }
+    .section-heading p, .body-copy { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+    .feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .feature { min-height: 235px; padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(20,29,47,.9), rgba(10,14,24,.92)); transition: transform .22s ease, border-color .22s ease; }
+    .feature:hover { transform: translateY(-4px); border-color: rgba(125,210,238,.34); }
+    .feature-icon { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 14px; border: 1px solid rgba(134,195,255,.2); background: linear-gradient(135deg, rgba(121,232,244,.13), rgba(180,154,255,.14)); color: #c6e9ff; font-size: 19px; }
+    .feature h3 { margin: 20px 0 8px; font-size: 17px; letter-spacing: -.02em; }
+    .feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
+    .showcase { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 54px; }
+    .showcase.reverse .showcase-visual { order: 2; }
+    .showcase-copy h2 { max-width: 540px; }
+    .showcase-copy p { color: var(--muted); font-size: 14px; line-height: 1.85; }
+    .check-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+    .check-list li { display: flex; align-items: flex-start; gap: 10px; color: #d2dced; font-size: 13px; }
+    .check-list li::before { content: "✓"; color: var(--green); font-weight: 900; }
+    .showcase-visual { min-height: 335px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); border-radius: 26px; background: radial-gradient(ellipse at 50% 40%, rgba(114,124,255,.19), transparent 55%), linear-gradient(145deg, #121a2c, #090d17); }
+    .daylight-card { width: min(80%, 360px); padding: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 19px; background: linear-gradient(145deg, rgba(33,44,71,.86), rgba(10,15,28,.9)); box-shadow: 0 25px 70px #0008; }
+    .daylight-sun { width: 78px; height: 78px; border-radius: 50%; margin: 8px auto 20px; background: radial-gradient(circle at 35% 35%, #fff1bd, #ffc879 50%, #ec8c86); box-shadow: 0 0 55px rgba(255,188,126,.3); }
+    .daylight-label { text-align: center; color: #f1e8d8; font-size: 20px; font-weight: 750; }
+    .daylight-sub { text-align: center; color: #b5bfd2; font-size: 11px; margin-top: 5px; }
+    .timeline { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; margin-top: 23px; }
+    .timeline span { height: 5px; border-radius: 10px; background: linear-gradient(90deg, #f8c77f, #e69c9d, #9c9cf3, #7ccfe0); }
+    .aurora-art { position: absolute; inset: 0; background: radial-gradient(ellipse at 22% 78%, rgba(44,221,225,.26), transparent 38%), radial-gradient(ellipse at 70% 25%, rgba(155,105,255,.34), transparent 42%), radial-gradient(ellipse at 50% 100%, rgba(82,121,255,.22), transparent 48%); }
+    .palette-panel { position: relative; width: min(82%, 370px); padding: 20px; border: 1px solid rgba(255,255,255,.2); border-radius: 19px; background: rgba(9,14,28,.76); backdrop-filter: blur(16px); box-shadow: 0 25px 70px #0008; }
+    .palette-title { color: #e6edff; font-size: 12px; font-weight: 750; }
+    .palette-caption { color: #aab8d2; font-size: 10px; margin-top: 3px; }
+    .swatches { display: flex; gap: 8px; margin-top: 20px; }
+    .swatches span { height: 45px; flex: 1; border-radius: 9px; border: 1px solid rgba(255,255,255,.15); }
+    .swatches span:nth-child(1) { background: #4cc6d0; }.swatches span:nth-child(2) { background: #607bd9; }.swatches span:nth-child(3) { background: #8563c7; }.swatches span:nth-child(4) { background: #c18be1; }
+    .phone-scene { position: relative; width: min(74%, 260px); height: 300px; border: 5px solid #30394f; border-radius: 31px; background: linear-gradient(160deg, #182944, #0b1020 65%, #21163a); box-shadow: 0 30px 75px #0009; padding: 30px 17px 18px; }
+    .phone-notch { position: absolute; top: 9px; left: 50%; transform: translateX(-50%); width: 62px; height: 6px; border-radius: 9px; background: #050812; }
+    .phone-time { font-size: 32px; letter-spacing: -.06em; font-weight: 800; text-align: center; margin-top: 20px; }
+    .phone-label { color: #aebed8; font-size: 10px; text-align: center; }
+    .phone-pad { margin-top: 26px; display: grid; grid-template-columns: repeat(3,1fr); gap: 7px; }
+    .phone-pad span { height: 42px; border: 1px solid rgba(255,255,255,.15); border-radius: 10px; background: rgba(255,255,255,.08); }
+    .phone-pad span:nth-child(5) { border-color: rgba(121,232,244,.7); background: rgba(121,232,244,.16); }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; margin-top: 32px; }
+    .step { padding: 22px; border-top: 1px solid var(--line-strong); background: linear-gradient(180deg, rgba(255,255,255,.035), transparent); }
+    .step-number { color: var(--cyan); font-size: 11px; letter-spacing: .15em; font-weight: 800; }
+    .step h3 { margin: 10px 0 7px; font-size: 16px; }
+    .step p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .download-section { background: linear-gradient(180deg, transparent, rgba(24,34,58,.32), transparent); }
+    .download-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .download-card { position: relative; overflow: hidden; padding: 30px; border: 1px solid var(--line-strong); border-radius: 23px; background: linear-gradient(145deg, rgba(23,34,57,.95), rgba(10,14,24,.96)); }
+    .download-card::after { content: ""; position: absolute; width: 190px; height: 190px; right: -85px; top: -100px; border-radius: 50%; background: rgba(115,169,255,.14); filter: blur(5px); }
+    .download-type { color: var(--cyan); font-size: 10px; letter-spacing: .17em; text-transform: uppercase; font-weight: 800; }
+    .download-card h3 { margin: 12px 0 6px; font-size: 25px; letter-spacing: -.04em; }
+    .download-card p { min-height: 50px; margin: 0; color: var(--muted); font-size: 13px; }
+    .download-meta { margin-top: 16px; color: #8795ae; font-size: 10px; }
+    .download-card .button { margin-top: 20px; position: relative; z-index: 1; }
+    .compat { margin-top: 18px; color: #8592aa; font-size: 11px; }
+    .privacy-panel { display: grid; grid-template-columns: .8fr 1.2fr; gap: 35px; padding: 34px; border: 1px solid var(--line); border-radius: 25px; background: radial-gradient(ellipse at 90% 10%, rgba(104,127,255,.14), transparent 45%), #0d1321; }
+    .privacy-panel h2 { font-size: clamp(30px,4vw,43px); }
+    .privacy-points { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; align-content: center; }
+    .privacy-point { padding: 16px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255,255,255,.025); }
+    .privacy-point strong { display: block; font-size: 13px; margin-bottom: 5px; }
+    .privacy-point span { color: var(--muted); font-size: 11px; line-height: 1.6; display: block; }
+    .faq { display: grid; grid-template-columns: .7fr 1.3fr; gap: 55px; }
+    .faq-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+    summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 18px; color: #eaf0ff; font-size: 14px; font-weight: 700; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--cyan); font-size: 20px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 12px 28px 0 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .final-cta { padding: 52px; overflow: hidden; position: relative; border: 1px solid rgba(135,183,255,.25); border-radius: 28px; background: radial-gradient(ellipse at 82% 0%, rgba(134,113,255,.2), transparent 45%), radial-gradient(ellipse at 0% 100%, rgba(55,205,222,.12), transparent 40%), linear-gradient(120deg,#141e33,#0a0f1b); }
+    .final-cta h2 { max-width: 660px; font-size: clamp(36px,5vw,58px); }
+    .final-cta p { max-width: 610px; color: var(--muted); font-size: 14px; }
+    footer { border-top: 1px solid var(--line); padding: 30px 0 38px; color: #7e8ba4; font-size: 11px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: #dbe9ff; }
+    .smallprint { margin-top: 13px; max-width: 800px; color: #64718a; font-size: 10px; }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 18px; padding-top: 64px; }
+      .hero-art { min-height: 420px; }
+      .showcase { gap: 30px; }
+      .feature-grid { grid-template-columns: repeat(2,1fr); }
+      .faq { gap: 30px; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: min(var(--max), calc(100% - 32px)); }
+      .announcement { font-size: 10px; }
+      .nav { height: 66px; gap: 12px; }
+      .nav-links { display: none; }
+      .brand { font-size: 12px; }
+      .brand-mark { width: 33px; height: 33px; }
+      .nav-cta { padding: 9px 12px; font-size: 11px; }
+      .hero { padding-block: 55px 35px; min-height: auto; }
+      h1 { font-size: clamp(48px, 14vw, 68px); }
+      .hero-copy { font-size: 15px; }
+      .hero-art { min-height: 330px; }
+      .tv-frame { transform: none; padding: 7px; }
+      .tv-screen { min-height: 245px; padding: 15px; }
+      .screen-time { font-size: 38px; margin-top: 19px; }
+      .screen-greeting { margin-top: 22px; }
+      .app-row { gap: 6px; }
+      .app-tile { border-radius: 8px; font-size: 15px; }
+      .halo { width: 260px; }
+      .orbit { width: 300px; height: 145px; }
+      .orbit.orbit-two { width: 290px; height: 180px; }
+      .art-caption { right: 0; bottom: -1px; }
+      .trust-items { grid-template-columns: 1fr 1fr; gap: 15px 8px; padding-block: 18px; }
+      section { padding-block: 68px; }
+      .feature-grid, .download-grid, .steps, .showcase, .privacy-panel, .faq { grid-template-columns: 1fr; }
+      .feature { min-height: 0; }
+      .showcase.reverse .showcase-visual { order: 0; }
+      .showcase-visual { min-height: 290px; }
+      .showcase-copy { order: 1; }
+      .privacy-panel { padding: 24px; gap: 20px; }
+      .privacy-points { grid-template-columns: 1fr 1fr; gap: 9px; }
+      .privacy-point { padding: 13px; }
+      .final-cta { padding: 30px 23px; }
+      .download-card { padding: 24px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
   </style>
 </head>
 <body>
-<header class="wrap nav">
-  <a class="brand" href="#"><span class="mark">A</span><span>ADUJI</span></a>
-  <nav class="navlinks"><a href="#experience">Experience</a><a href="#downloads">Downloads</a><a href="#creator">Creator</a></nav>
-  <a class="pill" href="#downloads">Get Aduji ↗</a>
-</header>
-<main>
-  <div class="wrap hero">
-    <div>
-      <span class="eyebrow"><span class="dot"></span> A new dimension for your screen</span>
-      <h1>Your screen.<br><span class="gradient">Your universe.</span></h1>
-      <p class="lead">Meet ADUJI — a thoughtful Android TV experience built around personalisation, atmosphere and a more connected way to enjoy your screen.</p>
-      <div class="actions"><a class="btn primary" href="#downloads">Explore downloads <span>↗</span></a><a class="btn secondary" href="#experience">Discover ADUJI</a></div>
-      <p class="fine">Made with curiosity. Designed to feel like yours.</p>
-    </div>
-    <div class="visual" aria-label="Abstract futuristic ADUJI interface artwork"><div class="orb"></div><div class="orbit"></div><div class="orbit two"></div><div class="glass"><div class="glass-top"><span>ADUJI HOME</span><span>● CONNECTED</span></div><div class="clock">08:42</div><div class="weather">A calmer, more personal home screen.</div><div class="minirow"><div class="mini"></div><div class="mini"></div><div class="mini"></div></div></div></div>
+  <div class="announcement"><span>✦</span> ADUJI TV — a more personal home screen for the biggest screen in your home</div>
+  <div class="nav-shell">
+    <header class="wrap nav">
+      <a class="brand" href="#" aria-label="ADUJI home"><span class="brand-mark">A</span><span>ADUJI</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#daylight">Daylight Engine</a>
+        <a href="#connect">Connect</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="#downloads">Get ADUJI <span aria-hidden="true">↗</span></a>
+    </header>
   </div>
-  <section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">The ADUJI experience</div><h2>More than a launcher.<br>A living interface.</h2><p>Designed to make the big screen feel personal, useful and alive.</p></div>
-    <div class="grid">
-      <article class="card"><div class="icon">◷</div><h3>ChronoSense</h3><p>A time-aware visual experience that can shift its atmosphere throughout the day, from bright mornings to calmer evenings.</p></article>
-      <article class="card"><div class="icon">▦</div><h3>Your TV, your layout</h3><p>A home screen built around the apps and shortcuts that matter, with personalisation at the centre.</p></article>
-      <article class="card"><div class="icon">⌁</div><h3>Connected companion</h3><p>ADUJI Connect brings a companion-phone experience to the TV setup, including the pairing workflow.</p></article>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow"><span class="pulse"></span> Your TV, reimagined</span>
+        <h1>Make the<br><span class="gradient">screen yours.</span></h1>
+        <p class="hero-copy">A calmer, more cinematic home for your TV. ADUJI brings your apps, atmosphere and everyday shortcuts together in an experience shaped around you — and the remote in your hand.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#downloads">Explore downloads <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#experience">Discover the experience</a>
+        </div>
+        <p class="hero-note">Designed for the big screen · Remote-first interaction · Personal by design</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of the ADUJI TV interface on a television">
+        <div class="halo"></div><div class="orbit"></div><div class="orbit orbit-two"></div>
+        <div>
+          <div class="tv-frame">
+            <div class="tv-screen">
+              <div class="screen-top"><span>ADUJI HOME</span><span>◉ &nbsp; YOUR SPACE</span></div>
+              <div class="screen-time">08:42</div>
+              <div class="screen-date">MONDAY · YOUR EVENING, YOUR WAY</div>
+              <div class="screen-greeting">Welcome back.</div>
+              <div class="screen-sub">Everything you want to reach, right here.</div>
+              <div class="app-row">
+                <div class="app-tile focused">▶</div><div class="app-tile">♫</div><div class="app-tile">▣</div><div class="app-tile">⌂</div><div class="app-tile">⚙</div>
+              </div>
+              <div class="screen-bottom"><span>YOUR APPS</span><span>SELECT &nbsp; OPEN</span></div>
+            </div>
+          </div>
+          <div class="tv-stand"></div>
+        </div>
+        <div class="art-caption">A new home for your TV.</div>
+      </div>
     </div>
-  </div></section>
-  <section id="downloads"><div class="wrap"><div class="section-head"><div class="kicker">Get started</div><h2>Two apps. One ecosystem.</h2><p>Choose the app for your device. Each button downloads the APK directly from this website.</p></div>
-    <div class="downloads">
-      <article class="download-card"><div class="tag">For Android TV</div><h3>ADUJI TV Launcher</h3><p>The big-screen home experience, including personalisation and ChronoSense.</p><a class="btn primary" href="/downloads/aduji-tv.apk" download="ADUJI-TV.apk">Download ADUJI TV ↓</a><div class="status">Signed public APK pending</div></article>
-      <article class="download-card"><div class="tag">For Android phones</div><h3>ADUJI Connect</h3><p>The companion app for pairing your phone with your ADUJI TV experience.</p><a class="btn secondary" href="/downloads/aduji-connect.apk" download="ADUJI-Connect.apk">Download ADUJI Connect ↓</a><div class="status">Signed public APK pending</div></article>
+
+    <div class="trust-strip">
+      <div class="wrap trust-items">
+        <div class="trust-item"><span class="trust-icon">⌖</span> Built for remote navigation</div>
+        <div class="trust-item"><span class="trust-icon">✧</span> Personalise your atmosphere</div>
+        <div class="trust-item"><span class="trust-icon">◌</span> Offline-first direction</div>
+        <div class="trust-item"><span class="trust-icon">▣</span> TV + phone companion</div>
+      </div>
     </div>
-    <p class="fine">The download buttons are wired to the direct APK URLs. Signed installation packages are being prepared; the links will work once those APK files are published.</p>
-  </div></section>
-  <section id="creator"><div class="wrap about">
-    <div class="portrait" role="img" aria-label="Creator portrait placeholder"><div class="monogram">PA</div></div>
-    <div><div class="kicker">Behind the project</div><h2>Built with a big-screen vision.</h2><p>I'm the creator behind ADUJI. I started this project with a simple ambition: make the Android TV experience feel more intentional, more personal and more enjoyable to use.</p><p>ADUJI is an ongoing independent project shaped by experimentation, learning and a belief that everyday technology can feel extraordinary.</p><p class="quote">“Technology should adapt to the person using it — not the other way around.”</p></div>
-  </div></section>
-  <section><div class="wrap"><div class="cta"><div class="kicker">Welcome to ADUJI</div><h2>Make your screen feel like yours.</h2><p>Explore the apps, discover the experience and follow the journey as ADUJI grows.</p><a class="btn primary" href="#downloads">Get the apps ↗</a></div></div></section>
-</main>
-<footer class="wrap footer"><span>© <span id="year"></span> ADUJI. Built for a more personal screen.</span><span>Independent project · Android TV & Android</span></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="kicker">The ADUJI experience</div>
+          <h2>Not just a row of apps.<br>A home that feels like yours.</h2>
+          <p>Thoughtful details make the difference: the way you move, the way your screen changes through the day, and how quickly you get to what you came to watch.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon">▦</div><h3>Your apps, your space</h3><p>Bring the apps you use into a focused home screen, with a layout designed for comfortable viewing from across the room.</p></article>
+          <article class="feature"><div class="feature-icon">◷</div><h3>Daylight Engine 2.0</h3><p>A time-aware atmosphere designed to move with the day, from brighter mornings to softer evenings and a calmer night.</p></article>
+          <article class="feature"><div class="feature-icon">✧</div><h3>Aurora Sync</h3><p>A visual system that takes cues from your wallpaper palette and carries those colours into the launcher experience.</p></article>
+          <article class="feature"><div class="feature-icon">▤</div><h3>Wallpaper, reimagined</h3><p>Make the screen feel personal with image and motion wallpaper direction, collections and thoughtful transitions.</p></article>
+          <article class="feature"><div class="feature-icon">⌘</div><h3>Made for the remote</h3><p>Clear focus states, generous targets and directional navigation keep the experience centred on the remote you already use.</p></article>
+          <article class="feature"><div class="feature-icon">◉</div><h3>A connected companion</h3><p>ADUJI Connect is the phone-side companion concept for pairing, remote interaction and bringing personal touches to your TV.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="daylight">
+      <div class="wrap showcase">
+        <div class="showcase-visual">
+          <div class="daylight-card">
+            <div class="daylight-sun"></div>
+            <div class="daylight-label">A screen in rhythm.</div>
+            <div class="daylight-sub">The atmosphere shifts with your day.</div>
+            <div class="timeline"><span></span><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="showcase-copy">
+          <div class="kicker">Aduji Daylight Engine 2.0</div>
+          <h2>Your TV should feel different at 8 AM than it does at midnight.</h2>
+          <p>Daylight Engine is ADUJI's approach to a screen that feels in step with your surroundings. Build a visual rhythm around local time, sunrise and sunset, with weather-aware selection and smooth crossfades as part of the experience.</p>
+          <ul class="check-list">
+            <li>Sunrise and sunset-aware atmosphere</li>
+            <li>Weather-aware wallpaper selection direction</li>
+            <li>Intelligent rotation and smooth crossfade transitions</li>
+            <li>Offline-first behaviour for core time-based scenes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap showcase reverse">
+        <div class="showcase-visual">
+          <div class="aurora-art"></div>
+          <div class="palette-panel">
+            <div class="palette-title">AURORA SYNC</div>
+            <div class="palette-caption">One wallpaper. A colour language across your screen.</div>
+            <div class="swatches"><span></span><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="showcase-copy">
+          <div class="kicker">A living visual identity</div>
+          <h2>Let your wallpaper set the mood.</h2>
+          <p>Aurora Sync is designed to make the interface feel connected to the artwork behind it. Instead of treating wallpaper and UI as separate layers, ADUJI brings them together through a coordinated accent palette and restrained ambient colour.</p>
+          <ul class="check-list">
+            <li>Wallpaper-led accent colour direction</li>
+            <li>Glass-inspired surfaces and subtle highlights</li>
+            <li>Focused transitions that respect TV hardware</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="wrap showcase">
+        <div class="showcase-visual">
+          <div class="phone-scene">
+            <div class="phone-notch"></div>
+            <div class="phone-time">08:42</div>
+            <div class="phone-label">ADUJI CONNECT</div>
+            <div class="phone-pad"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="showcase-copy">
+          <div class="kicker">The companion experience</div>
+          <h2>Your phone and TV, working together.</h2>
+          <p>ADUJI Connect extends the experience beyond the television. The companion app is being shaped around device pairing, convenient remote interaction and bringing personal touches — such as wallpapers — from your phone to your TV.</p>
+          <ul class="check-list">
+            <li>Phone-to-TV pairing workflow</li>
+            <li>Remote interaction designed for everyday control</li>
+            <li>Personalisation handoff, including wallpaper transfer</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap steps">
+        <article class="step"><div class="step-number">01 / PAIR</div><h3>Connect your devices</h3><p>Start the pairing flow from your TV and companion phone on a supported local network.</p></article>
+        <article class="step"><div class="step-number">02 / CONTROL</div><h3>Use your phone</h3><p>Reach for the companion experience when you want another way to interact with your TV.</p></article>
+        <article class="step"><div class="step-number">03 / PERSONALISE</div><h3>Make it yours</h3><p>Bring selected personalisation options from your phone into your ADUJI setup.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="downloads">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="kicker">Get started with ADUJI</div>
+          <h2>One TV experience.<br>A companion in your pocket.</h2>
+          <p>Choose the app for the device you want to use. These buttons link directly to the APK files hosted by the ADUJI website.</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="download-type">For Android TV / supported Fire TV</div>
+            <h3>ADUJI TV Launcher</h3>
+            <p>A more personal home screen, built around your apps, wallpapers and a cinematic TV experience.</p>
+            <div class="download-meta">Android application package · Direct download</div>
+            <a class="button button-primary" href="/downloads/aduji-tv.apk" download="ADUJI-TV.apk">Download ADUJI TV <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="download-card">
+            <div class="download-type">For Android phones</div>
+            <h3>ADUJI Connect</h3>
+            <p>The companion app for the ADUJI TV setup, with pairing and phone-side interaction features.</p>
+            <div class="download-meta">Android application package · Direct download</div>
+            <a class="button button-secondary" href="/downloads/aduji-connect.apk" download="ADUJI-Connect.apk">Download ADUJI Connect <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+        <p class="compat">Compatibility varies by device manufacturer and firmware. Check your device's Android / Fire OS version and installation requirements before installing. Fire TV home-button behaviour may be restricted by the device.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap privacy-panel">
+        <div>
+          <div class="kicker">A considered approach</div>
+          <h2>Your screen.<br>Your choices.</h2>
+          <p class="body-copy">ADUJI is being built around a straightforward idea: your TV experience should feel personal, stay responsive and avoid unnecessary complexity.</p>
+        </div>
+        <div class="privacy-points">
+          <div class="privacy-point"><strong>Personal by design</strong><span>Choose the atmosphere and shortcuts that make sense in your home.</span></div>
+          <div class="privacy-point"><strong>Offline-first direction</strong><span>Core launcher experiences should remain useful when connectivity is limited.</span></div>
+          <div class="privacy-point"><strong>Performance-minded</strong><span>Animations and visual effects should respect the limits of TV hardware.</span></div>
+          <div class="privacy-point"><strong>Privacy-conscious</strong><span>Keep data collection and external dependencies to a minimum, with clear explanations of any permissions.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <div>
+          <div class="kicker">A few useful details</div>
+          <h2>Good to know.</h2>
+          <p class="body-copy">A few answers before you install ADUJI on your TV or phone.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>Which devices is ADUJI designed for?</summary><p>ADUJI TV is designed for Android TV devices and supported Fire TV hardware. Actual compatibility and the ability to replace or redirect the system Home experience depend on the device manufacturer and firmware.</p></details>
+          <details><summary>Will it work with every Fire TV remote?</summary><p>ADUJI is designed around D-pad and remote navigation. Some Fire TV models restrict third-party launchers from taking over the system Home button, so behaviour can vary by model and OS version.</p></details>
+          <details><summary>What is Daylight Engine?</summary><p>Daylight Engine is ADUJI's time-aware visual system. Its design direction includes sunrise and sunset automation, weather-aware wallpaper selection, intelligent rotation and smooth transitions.</p></details>
+          <details><summary>What does ADUJI Connect do?</summary><p>ADUJI Connect is the Android phone companion for the TV experience. Its intended capabilities include pairing, remote interaction and selected personalisation transfers.</p></details>
+          <details><summary>Are the downloads direct APK files?</summary><p>Yes. The download buttons point to APK files hosted in this website's downloads folder. Android may ask you to review installation permissions for apps installed outside an app store.</p></details>
+          <details><summary>Can I use ADUJI without an internet connection?</summary><p>ADUJI's design prioritises offline-first operation for core launcher experiences. Features that depend on weather, network pairing or external content may still need connectivity.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final-cta">
+          <div class="kicker">Welcome to ADUJI</div>
+          <h2>A better feeling starts at the home screen.</h2>
+          <p>Bring a more personal atmosphere to your TV. Explore the launcher, meet the companion experience and make the biggest screen in your home feel like yours.</p>
+          <div class="actions"><a class="button button-primary" href="#downloads">Get ADUJI <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#experience">Explore the experience</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-inner">
+        <a class="brand" href="#"><span class="brand-mark">A</span><span>ADUJI</span></a>
+        <div class="footer-links"><a href="#experience">Experience</a><a href="#downloads">Downloads</a><a href="#faq">FAQ</a><a href="https://github.com/ajiokpepaul-ux/ADUJI-OFFICIAL-WEB">Website source</a></div>
+        <span>© <span id="year"></span> ADUJI. Make the screen yours.</span>
+      </div>
+      <p class="smallprint">ADUJI is an independent software project. Android TV and Fire TV compatibility, launcher replacement behaviour and available features can vary by device, firmware and app version. Product visuals on this page are illustrative interface concepts.</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
